@@ -1,0 +1,16 @@
+com\inventario\exception\BusinessException.class
+com\inventario\model\Proveedor.class
+com\inventario\dto\ProveedorDtoCreate.class
+com\inventario\service\ReporteService.class
+com\inventario\dto\ProveedorDtoResponse.class
+com\inventario\service\ProveedorService.class
+com\inventario\dto\ProductoDtoResponse.class
+com\inventario\controller\AlertaController.class
+com\inventario\dto\MovimientoDto.class
+com\inventario\service\AlertaService.class
+com\inventario\model\Producto.class
+com\inventario\repository\ProveedorRepository.class
+com\inventario\controller\ProveedorController.class
+com\inventario\dto\ReporteInventarioDto.class
+com\inventario\dto\AlertaDtoResponse.class
+com\inventario\dto\ProveedorDtoUpdate.class
